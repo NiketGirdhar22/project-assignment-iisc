@@ -1,0 +1,27 @@
+{
+  "stage1": {
+    "detector_variant": "stage1",
+    "weights_path": "/Users/niketgirdhar/Downloads/iisc-proj-associate/weights/best_detector.pth",
+    "HOTA": null,
+    "MOTA": 0.18749342866154983,
+    "IDSW": 1922,
+    "Precision": 0.6048200785667412,
+    "Recall": 0.5895103914765359
+  },
+  "stage2": {
+    "detector_variant": "stage2",
+    "weights_path": "/Users/niketgirdhar/Downloads/iisc-proj-associate/weights/stage2_best_weights.pth",
+    "HOTA": null,
+    "MOTA": 0.4448883748641923,
+    "IDSW": 1729,
+    "Precision": 0.8091985159884577,
+    "Recall": 0.6019784109627448
+  },
+  "delta_stage2_minus_stage1": {
+    "HOTA": null,
+    "MOTA": 0.25739494620264247,
+    "IDSW": -193,
+    "Precision": 0.20437843742171646,
+    "Recall": 0.012468019486208903
+  }
+}

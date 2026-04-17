@@ -1,0 +1,17 @@
+Stage,Variant,Metric,Value
+Detection,stage1,Precision,0.3085380159468441
+Detection,stage1,Recall,0.4016650732503919
+Detection,stage1,mAP@0.50,0.3594749494078584
+Detection,stage1,mAP@0.50:0.95,0.20907818876000794
+Detection,stage1,mAR@0.50,0.4779952361287604
+Detection,stage1,mAR@0.50:0.95,0.29873508854463454
+Tracking,stage1,HOTA,
+Tracking,stage1,MOTA,0.18749342866154983
+Tracking,stage1,IDSW,1922.0
+Tracking,stage1,Precision,0.6048200785667412
+Tracking,stage1,Recall,0.5895103914765359
+Tracking,stage2,HOTA,
+Tracking,stage2,MOTA,0.4448883748641923
+Tracking,stage2,IDSW,1729.0
+Tracking,stage2,Precision,0.8091985159884577
+Tracking,stage2,Recall,0.6019784109627448

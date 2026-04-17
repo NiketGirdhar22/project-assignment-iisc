@@ -1,0 +1,38 @@
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local runtime noise
+*.log
+tmp/
+temp/
+
+# Large datasets (expected to be downloaded separately)
+VisDrone2019-DET-train/
+VisDrone2019-DET-val/
+VisDrone2019-MOT-val/
+
+# Optional generated working folders
+tracking_outputs/
+artifacts/
+
+# Keep model weights tracked (do not ignore *.pth)
+
+FORM_ANSWERS.md
